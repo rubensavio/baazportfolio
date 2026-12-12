@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import Reveal from "./Reveal";
 import { BRANDS, TRUSTED_BY } from "../../lib/brandsData";
 
@@ -35,14 +34,14 @@ export default function HomeBrands() {
                 key={`${brand.id}-${index}`}
                 className={`home-brand-logo${brand.large ? " home-brand-logo--large" : ""}`}
               >
-                <Image
+                <img
                   src={brand.logo}
                   alt={brand.name}
-                  fill
                   className="home-brand-logo-img"
-                  sizes="187px"
+                  width={187}
+                  height={brand.large ? 60 : 40}
                   loading="lazy"
-                  unoptimized
+                  decoding="async"
                 />
               </div>
             ))}

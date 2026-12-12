@@ -205,12 +205,66 @@ const structuredData = {
         "@type": "OfferCatalog",
         name: "Engineering & AI Services",
         itemListElement: [
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Vision Intelligence Platform" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "LLM Fine-Tuning" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Application Modernization" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Digital Process Automation" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Digital Supply Chain" } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "ERPs & CRMs" } },
+          {
+            "@type": "Offer",
+            url: `${baseUrl}/technologies/vision-intelligence`,
+            itemOffered: {
+              "@type": "Service",
+              name: "Vision Intelligence Platform",
+              url: `${baseUrl}/technologies/vision-intelligence`,
+              provider: { "@id": `${baseUrl}/#organization` },
+            },
+          },
+          {
+            "@type": "Offer",
+            url: `${baseUrl}/technologies/llm-fine-tuning`,
+            itemOffered: {
+              "@type": "Service",
+              name: "LLM Fine-Tuning",
+              url: `${baseUrl}/technologies/llm-fine-tuning`,
+              provider: { "@id": `${baseUrl}/#organization` },
+            },
+          },
+          {
+            "@type": "Offer",
+            url: `${baseUrl}/technologies/application-modernization`,
+            itemOffered: {
+              "@type": "Service",
+              name: "Application Modernization",
+              url: `${baseUrl}/technologies/application-modernization`,
+              provider: { "@id": `${baseUrl}/#organization` },
+            },
+          },
+          {
+            "@type": "Offer",
+            url: `${baseUrl}/technologies/digital-process-automation`,
+            itemOffered: {
+              "@type": "Service",
+              name: "Digital Process Automation",
+              url: `${baseUrl}/technologies/digital-process-automation`,
+              provider: { "@id": `${baseUrl}/#organization` },
+            },
+          },
+          {
+            "@type": "Offer",
+            url: `${baseUrl}/technologies/digital-supply-chain`,
+            itemOffered: {
+              "@type": "Service",
+              name: "Digital Supply Chain",
+              url: `${baseUrl}/technologies/digital-supply-chain`,
+              provider: { "@id": `${baseUrl}/#organization` },
+            },
+          },
+          {
+            "@type": "Offer",
+            url: `${baseUrl}/erp`,
+            itemOffered: {
+              "@type": "Service",
+              name: "ERPs & CRMs",
+              url: `${baseUrl}/erp`,
+              provider: { "@id": `${baseUrl}/#organization` },
+            },
+          },
         ],
       },
       priceRange: "$$$",
@@ -232,6 +286,8 @@ const structuredData = {
       primaryImageOfPage: {
         "@type": "ImageObject",
         url: `${baseUrl}/assets/ogdefault.png`,
+        width: 1200,
+        height: 630,
       },
       speakable: {
         "@type": "SpeakableSpecification",
@@ -282,33 +338,36 @@ const structuredData = {
       primaryImageOfPage: {
         "@type": "ImageObject",
         url: `${baseUrl}/assets/ogdefault.png`,
+        width: 1200,
+        height: 630,
       },
     },
     {
       "@type": "SiteNavigationElement",
       "@id": `${baseUrl}/#site-navigation`,
       name: "Main Navigation",
+      url: baseUrl,
       hasPart: [
-        { "@type": "WebPage", name: "About", url: `${baseUrl}/about` },
-        { "@type": "WebPage", name: "Services", url: `${baseUrl}/services` },
+        { "@type": "SiteNavigationElement", name: "About", url: `${baseUrl}/about` },
+        { "@type": "SiteNavigationElement", name: "Services", url: `${baseUrl}/services` },
         {
-          "@type": "WebPage",
+          "@type": "SiteNavigationElement",
           name: "Case Studies",
           url: `${baseUrl}/case-studies`,
         },
-        { "@type": "WebPage", name: "Blog", url: `${baseUrl}/blog` },
+        { "@type": "SiteNavigationElement", name: "Blog", url: `${baseUrl}/blog` },
         {
-          "@type": "WebPage",
+          "@type": "SiteNavigationElement",
           name: "Enterprise",
           url: `${baseUrl}/enterprise`,
         },
         {
-          "@type": "WebPage",
+          "@type": "SiteNavigationElement",
           name: "ERP Solutions",
           url: `${baseUrl}/erp`,
         },
         {
-          "@type": "WebPage",
+          "@type": "SiteNavigationElement",
           name: "Get in Touch",
           url: `${baseUrl}/get-in-touch`,
         },

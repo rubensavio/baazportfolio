@@ -39,6 +39,9 @@ export const metadata = {
   other: {
     "article:published_time": "2018-01-01",
     "article:modified_time": homeDateModified,
+    "og:updated_time": homeDateModified,
+    "dcterms.created": "2018-01-01",
+    "dcterms.modified": homeDateModified,
     "last-modified": homeDateModified,
     date: homeDateModified,
   },
@@ -47,6 +50,9 @@ export const metadata = {
 export default function Home() {
   return (
     <>
+      <meta property="article:published_time" content="2018-01-01" />
+      <meta property="article:modified_time" content={homeDateModified} />
+      <meta property="og:updated_time" content={homeDateModified} />
       <BreadcrumbScript items={[{ name: "Home", url: "/" }]} />
       <HomeFaqJsonLd />
       <HomePageClient />
