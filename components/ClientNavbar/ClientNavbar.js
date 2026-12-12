@@ -1,7 +1,9 @@
 "use client";
 
 import Navbar from "../Navbar/Navbar";
-import Headroom from "react-headroom";
+import HeadroomModule from "react-headroom";
+
+const Headroom = HeadroomModule?.default ?? HeadroomModule;
 
 export default function ClientNavbar() {
   return (
