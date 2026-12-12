@@ -22,7 +22,7 @@ const FAQ = ({ faqs, heading }) => {
               key={index}
               className={`faq-item ${openIndex === index ? "faq-item--open" : ""}`}
             >
-              <h2 id={`faq-heading-${index}`} className="faq-question-heading">
+              <h3 id={`faq-heading-${index}`} className="faq-question-heading">
                 <button
                   type="button"
                   id={`faq-question-${index}`}
@@ -36,7 +36,7 @@ const FAQ = ({ faqs, heading }) => {
                     {openIndex === index ? "−" : "+"}
                   </span>
                 </button>
-              </h2>
+              </h3>
               <div
                 id={`faq-answer-${index}`}
                 className="faq-answer"

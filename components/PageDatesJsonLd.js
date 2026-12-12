@@ -31,13 +31,10 @@ export default function PageDatesJsonLd({
     ...(description ? { description } : {}),
     ...(datePublished ? { datePublished } : {}),
     dateModified,
+    inLanguage: "en",
     author: { "@id": `${siteUrl}/#organization` },
-    isPartOf: {
-      "@type": "WebSite",
-      "@id": `${siteUrl}/#website`,
-      url: `${siteUrl}/`,
-      name: "Baaz",
-    },
+    publisher: { "@id": `${siteUrl}/#organization` },
+    isPartOf: { "@id": `${siteUrl}/#website` },
   };
 
   return (

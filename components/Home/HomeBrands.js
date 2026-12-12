@@ -30,25 +30,22 @@ export default function HomeBrands() {
               "--duration": `${animationDurationSec}s`,
             }}
           >
-            {duplicatedBrands.map((brand, index) => {
-              const isSvg = brand.logo.endsWith(".svg");
-              return (
-                <div
-                  key={`${brand.id}-${index}`}
-                  className={`home-brand-logo${brand.large ? " home-brand-logo--large" : ""}`}
-                >
-                  <Image
-                    src={brand.logo}
-                    alt={brand.name}
-                    fill
-                    className="home-brand-logo-img"
-                    sizes="187px"
-                    loading="lazy"
-                    unoptimized={isSvg}
-                  />
-                </div>
-              );
-            })}
+            {duplicatedBrands.map((brand, index) => (
+              <div
+                key={`${brand.id}-${index}`}
+                className={`home-brand-logo${brand.large ? " home-brand-logo--large" : ""}`}
+              >
+                <Image
+                  src={brand.logo}
+                  alt={brand.name}
+                  fill
+                  className="home-brand-logo-img"
+                  sizes="187px"
+                  loading="lazy"
+                  unoptimized
+                />
+              </div>
+            ))}
           </div>
         </div>
       </div>

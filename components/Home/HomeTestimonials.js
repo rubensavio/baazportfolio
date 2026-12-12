@@ -79,18 +79,20 @@ export default function HomeTestimonials() {
               style={{ transform: `translateX(-${currentIndex * 100}%)` }}
             >
               {TESTIMONIALS.map((item) => (
-                <article key={item.id} className="home-testimonial-card">
+                <figure key={item.id} className="home-testimonial-card">
                   <span className="home-testimonial-quote" aria-hidden="true">
                     &ldquo;
                   </span>
-                  <p className="home-testimonial-text">{item.text}</p>
-                  <div className="home-testimonial-user">
+                  <blockquote className="home-testimonial-text">
+                    {item.text}
+                  </blockquote>
+                  <figcaption className="home-testimonial-user">
                     <div>
                       <h3 id={`home-testimonial-${item.id}`} className="home-testimonial-name">{item.name}</h3>
                       <p className="home-testimonial-title">{item.title}</p>
                     </div>
-                  </div>
-                </article>
+                  </figcaption>
+                </figure>
               ))}
             </div>
           </div>
