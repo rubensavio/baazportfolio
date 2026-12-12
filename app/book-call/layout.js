@@ -13,7 +13,7 @@ export const metadata = {
   openGraph: {
     title: "Book a Call - Product Engineering with Baaz",
     description:
-      "Schedule a strategy or scoping call: product vision, stack, rescue, or greenfield. Baaz replies quickly-book your slot and get clarity on next steps.",
+      "Schedule a strategy or scoping call: product vision, stack, modernization, or greenfield. Baaz replies quickly-book your slot and get clarity.",
     url: `${baseUrl}/book-call`,
     siteName: "Baaz",
     images: [
@@ -29,7 +29,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Book a Call - Product Engineering with Baaz",
     description:
-      "Book a call for product vision, technical risk, rescue, or greenfield scope-fast response from Baaz. Secure your slot today.",
+      "Book a call for product vision, technical risk, modernization, or greenfield scope-fast response from Baaz. Secure your slot today.",
     images: [ogImage],
   },
 };

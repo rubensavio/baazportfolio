@@ -15,14 +15,14 @@ const FAQ = ({ faqs, heading }) => {
   return (
     <section className="faq-section" aria-label="Frequently Asked Questions">
       <div className="faq-wrapper">
-        <h2 className="faq-heading">{heading || "Frequently Asked Questions"}</h2>
+        <h2 id="faq-heading" className="faq-heading">{heading || "Frequently Asked Questions"}</h2>
         <div className="faq-list">
           {faqs.map((faq, index) => (
             <div
               key={index}
               className={`faq-item ${openIndex === index ? "faq-item--open" : ""}`}
             >
-              <h2 className="faq-question-heading">
+              <h2 id={`faq-heading-${index}`} className="faq-question-heading">
                 <button
                   type="button"
                   id={`faq-question-${index}`}

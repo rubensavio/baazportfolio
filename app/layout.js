@@ -9,9 +9,11 @@ import {
   BRAND_SCOPE_LINE,
 } from "../lib/brandPositioning";
 import { COMPANY_SCHEMA_ADDRESSES } from "../lib/companyAddresses";
+import { getContentDate } from "../lib/contentDates";
 import Script from "next/script";
 
 const baseUrl = getSiteUrl();
+const homeDateModified = getContentDate("/");
 
 const urbanist = Urbanist({
   subsets: ["latin"],
@@ -95,6 +97,11 @@ const structuredData = {
       name: "Baaz",
       url: baseUrl,
       email: "support@baaz.pro",
+      telephone: "+91-9986255177",
+      foundingLocation: {
+        "@type": "Place",
+        name: "Bengaluru, Karnataka, India",
+      },
       logo: {
         "@type": "ImageObject",
         url: `${baseUrl}/assets/Logo.png`,
@@ -177,6 +184,8 @@ const structuredData = {
         "Marketing Consultant",
       ],
       provider: { "@id": `${baseUrl}/#organization` },
+      telephone: "+91-9986255177",
+      priceRange: "$$$",
       areaServed: AREA_SERVED_COUNTRIES,
       address: COMPANY_SCHEMA_ADDRESSES,
     },
@@ -186,11 +195,25 @@ const structuredData = {
       url: baseUrl,
       name: `Custom Software Development & Product Engineering | Baaz`,
       description: `Baaz is a ${BRAND_POSITIONING_COMBINED} ${BRAND_SCOPE_LINE}. Strategy, UI/UX, web, mobile & AI since 2018.`,
+      datePublished: "2018-01-01",
+      dateModified: homeDateModified,
+      author: { "@id": `${baseUrl}/#organization` },
+      publisher: { "@id": `${baseUrl}/#organization` },
       isPartOf: { "@id": `${baseUrl}/#website` },
       about: { "@id": `${baseUrl}/#organization` },
       primaryImageOfPage: {
         "@type": "ImageObject",
         url: `${baseUrl}/assets/ogdefault.png`,
+      },
+      speakable: {
+        "@type": "SpeakableSpecification",
+        cssSelector: [
+          ".home-hero-headline",
+          ".home-hero-sub",
+          ".home-trusted-intro",
+          ".faq-question-text",
+          ".faq-answer-text",
+        ],
       },
       inLanguage: "en",
     },
@@ -271,6 +294,12 @@ export default function RootLayout({ children }) {
     >
       <head>
         <link
+          rel="sitemap"
+          type="application/xml"
+          title="Sitemap"
+          href="/sitemap.xml"
+        />
+        <link
           rel="preload"
           href="/assets/HomeHeroSectionIcon.webp"
           as="image"
@@ -292,6 +321,9 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body>
+        <a href="#main-content" className="skip-to-content">
+          Skip to main content
+        </a>
         {children}
       </body>
     </html>

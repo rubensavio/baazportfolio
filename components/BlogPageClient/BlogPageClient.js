@@ -75,9 +75,9 @@ export default function BlogPageClient() {
             <div className="blog-hero-right">
               <p className="blog-hero-direct">
                 The Baaz blog publishes practical guides on product engineering,
-                custom software, AI, architecture, and project rescue-written to
-                answer buyer questions directly, with checklists and definitions you
-                can quote or verify.
+                custom software, AI, architecture, and legacy
+                modernization-written to answer buyer questions directly, with
+                checklists and definitions you can quote or verify.
               </p>
               <p className="blog-hero-intro">
                 Guides and insights on product engineering, software development,
@@ -102,9 +102,9 @@ export default function BlogPageClient() {
               Which guides match your situation?
             </h2>
             <p className="blog-topic-lede">
-              Browse by topic-product scoping, partner selection, rescue, and
-              enterprise delivery. Each post opens with a direct answer you can
-              quote or verify.
+              Browse by topic-product scoping, partner selection, legacy
+              modernization, and enterprise delivery. Each post opens with a
+              direct answer you can quote or verify.
             </p>
           </Reveal>
         </section>

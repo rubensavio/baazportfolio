@@ -12,22 +12,30 @@ import { getSiteUrl } from "../lib/siteUrl";
  * Pages that already emit a dated Article (blog posts, case studies) do not
  * need this.
  */
-export default function PageDatesJsonLd({ path, name, description }) {
+export default function PageDatesJsonLd({
+  path,
+  name,
+  description,
+  datePublished,
+}) {
   const dateModified = getContentDate(path);
-  const url = `${getSiteUrl()}${path === "/" ? "" : path}`;
+  const siteUrl = getSiteUrl();
+  const url = `${siteUrl}${path === "/" ? "" : path}`;
 
   const schema = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "@id": `${url}#webpage`,
+    "@id": `${url}/#webpage`,
     url,
     ...(name ? { name } : {}),
     ...(description ? { description } : {}),
+    ...(datePublished ? { datePublished } : {}),
     dateModified,
+    author: { "@id": `${siteUrl}/#organization` },
     isPartOf: {
       "@type": "WebSite",
-      "@id": `${getSiteUrl()}/#website`,
-      url: `${getSiteUrl()}/`,
+      "@id": `${siteUrl}/#website`,
+      url: `${siteUrl}/`,
       name: "Baaz",
     },
   };

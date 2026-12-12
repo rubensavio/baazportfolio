@@ -8,6 +8,7 @@ export default function HomeHero() {
     <section className="home-hero">
       <div className="home-hero-body">
         <h1
+          id="home-hero-heading"
           className="home-hero-headline home-hero-headline--serif"
           dangerouslySetInnerHTML={{ __html: headline }}
         />

@@ -17,7 +17,7 @@ export default function HomeWhyBaaz() {
           <Reveal key={num} className="home-why-row">
             <div className="home-why-word">
               <span className="home-why-num">{num}</span>
-              <h3 className="home-why-title">
+              <h3 id={`home-why-${num}`} className="home-why-title">
                 {title}
                 <span className="home-why-accent">.</span>
               </h3>

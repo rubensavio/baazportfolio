@@ -19,7 +19,7 @@ export default function HomePageClient() {
   return (
     <div className="baaz-v2 home-v2">
       <ClientNavbar />
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <HomeHero />
         <HomeBrands />
         <HomeWork />

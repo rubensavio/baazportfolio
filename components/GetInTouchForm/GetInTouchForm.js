@@ -82,8 +82,9 @@ function ContactSupplemental() {
             <h3 className="contact-info-card-title">Services &amp; programs</h3>
             <p className="contact-info-card-text">
               End-to-end delivery from discovery through launch: strategy, UX,
-              engineering, mobile, and AI where it earns its place-plus rescue,
-              enterprise, and go-to-market support when scope demands it.
+              engineering, mobile, and AI where it earns its place-plus legacy
+              modernization, enterprise, and go-to-market support when scope
+              demands it.
             </p>
             <ul className="contact-pill-row">
               {CONTACT_CAPABILITY_LINKS.map(({ href, label }) => (
@@ -202,7 +203,7 @@ function Form() {
             <p className="form-subtitle">
               Baaz works with founders, engineering leaders, and enterprise
               product teams who need to ship production-grade software-whether
-              that is a greenfield product, a platform rescue, or AI features
+              that is a greenfield product, legacy modernization, or AI features
               built on top of existing infrastructure. Tell us what you are
               building and we will respond with a direct assessment and proposed
               next step, typically within one business day.

@@ -7,7 +7,8 @@ export default function Home() {
     <>
       <PageDatesJsonLd
         path="/"
-        name="Baaz - Product engineering &amp; custom software"
+        name="Baaz - Product engineering & custom software"
+        datePublished="2018-01-01"
       />
       <HomeFaqJsonLd />
       <HomePageClient />
