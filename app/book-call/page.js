@@ -9,7 +9,7 @@ const BOOK_CALL_FAQS = [
   {
     question: "What happens on the call?",
     answer:
-      "You'll talk directly with the CEO of Baaz about your goals, scope, timeline, budget, and technical risks. By the end you'll have a clearer view of the right approach and next steps - whether that's a greenfield build, a rescue, or scaling an existing product.",
+      "You'll talk directly with the CEO of Baaz about your goals, scope, timeline, budget, and technical risks. By the end you'll have a clearer view of the right approach and next steps - whether that's a greenfield build, legacy modernization, or scaling an existing product.",
   },
   {
     question: "Is the call free?",

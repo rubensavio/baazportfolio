@@ -25,7 +25,7 @@ export default function HomeServices() {
               >
                 <span className="home-svc-entry-num">{service.num}</span>
                 <div>
-                  <h3 className="home-svc-entry-title">
+                  <h3 id={`home-service-${service.num}`} className="home-svc-entry-title">
                     {service.title}
                     <ArrowUpRightIcon className="home-ind-entry-arrow" />
                   </h3>

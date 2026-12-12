@@ -20,9 +20,9 @@ export default function HomeTechDepth() {
         </Reveal>
 
         <div className="home-tech-stack">
-          {categories.map((cat) => (
+          {categories.map((cat, idx) => (
             <div key={cat.title} className="home-tech-stack-row">
-              <h3 className="home-tech-stack-title">{cat.title}</h3>
+              <h3 id={`home-tech-${idx + 1}`} className="home-tech-stack-title">{cat.title}</h3>
               <div className="home-tech-chips">
                 {splitItems(cat.items).map((tech) => (
                   <span key={tech} className="home-tech-chip">

@@ -86,7 +86,7 @@ export default function HomeTestimonials() {
                   <p className="home-testimonial-text">{item.text}</p>
                   <div className="home-testimonial-user">
                     <div>
-                      <h3 className="home-testimonial-name">{item.name}</h3>
+                      <h3 id={`home-testimonial-${item.id}`} className="home-testimonial-name">{item.name}</h3>
                       <p className="home-testimonial-title">{item.title}</p>
                     </div>
                   </div>

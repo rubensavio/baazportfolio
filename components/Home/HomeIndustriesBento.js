@@ -19,7 +19,7 @@ export default function HomeIndustriesBento() {
                 <>
                   <span className="home-svc-entry-num">{item.num}</span>
                   <div>
-                    <h3 className="home-svc-entry-title">
+                    <h3 id={`home-industry-${item.num}`} className="home-svc-entry-title">
                       {item.title}
                       {item.href && <ArrowUpRightIcon className="home-ind-entry-arrow" />}
                     </h3>

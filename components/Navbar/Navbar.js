@@ -65,13 +65,14 @@ const Navbar = () => {
       <div className="navbar-container">
         {/* Logo */}
         <div className="navbar-logo">
-          <Link href="/">
+          <Link href="/" aria-label="Baaz home">
             <img
-              src="/assets/Logo.png"
+              src="/assets/Logo.webp"
               alt="baaz logo"
               width={120}
               height={32}
             />
+            <span className="sr-only">Baaz Home</span>
           </Link>
         </div>
 
@@ -108,21 +109,17 @@ const Navbar = () => {
             </div>
           </li>
           <li className="navbar-item dropdown">
-            <a
-              href="#"
-              className={`navbar-link ${
+            <span
+              className={`navbar-link navbar-link--trigger ${
                 pathname?.startsWith("/industry") ||
                 pathname?.startsWith("/erp")
                   ? "active"
                   : ""
               }`}
-              onClick={(e) => {
-                e.preventDefault();
-              }}
             >
               <span className="link-text">Industries we serve</span>
               <span className="dropdown-icon">▼</span>
-            </a>
+            </span>
             <div className="dropdown-menu industries-single-menu">
               <div className="mega-column">
                 {INDUSTRIES_WE_SERVE.map(({ label, href }) => (
@@ -180,8 +177,11 @@ const Navbar = () => {
 
         {/* Mobile Hamburger Menu */}
         <button
+          type="button"
           className={`hamburger-menu ${isMenuOpen ? "open" : ""}`}
           onClick={toggleMenu}
+          aria-label="Toggle navigation menu"
+          aria-expanded={isMenuOpen}
         >
           <span></span>
           <span></span>

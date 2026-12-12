@@ -176,8 +176,7 @@
     color: var(--home-text-2);
     line-height: 1.6;
     max-width: 73ch;
-    opacity: 0;
-    animation: home-fade-in 0.8s ease 0.7s forwards;
+    opacity: 1;
 
     @media (max-width: 768px) {
       font-size: 16px;
@@ -185,8 +184,7 @@
   }
 
   .home-hero-cta {
-    opacity: 0;
-    animation: home-fade-in 0.8s ease 0.85s forwards;
+    opacity: 1;
     flex-shrink: 0;
   }
 
@@ -260,8 +258,7 @@
     flex-wrap: wrap;
     border-top: 1px solid var(--home-border);
     border-bottom: 1px solid var(--home-border);
-    opacity: 0;
-    animation: home-fade-in 0.8s ease 1s forwards;
+    opacity: 1;
 
     @media (max-width: 768px) {
       display: block;
