@@ -396,18 +396,12 @@ export default function RootLayout({ children }) {
           title="Sitemap"
           href="/sitemap.xml"
         />
-        <link
-          rel="preload"
-          href="/assets/HomeHeroSectionIcon.webp"
-          as="image"
-          type="image/webp"
-        />
         <Script
           id="ga-gtag-src"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
           src={`https://www.googletagmanager.com/gtag/js?id=${gaMeasurementId}`}
         />
-        <Script id="ga-gtag-init" strategy="afterInteractive">
+        <Script id="ga-gtag-init" strategy="lazyOnload">
           {gtagScript}
         </Script>
         <script
