@@ -98,6 +98,7 @@ const structuredData = {
       alternateName: "Baaz.pro",
       legalName: "ATIIAD Technologies Pvt Ltd",
       url: baseUrl,
+      mainEntityOfPage: { "@id": `${baseUrl}/#webpage` },
       image: `${baseUrl}/assets/ogdefault.png`,
       email: "support@baaz.pro",
       telephone: "+91-9986255177",
@@ -169,6 +170,7 @@ const structuredData = {
       "@id": `${baseUrl}/#professional-service`,
       name: `Baaz - ${BRAND_POSITIONING_COMBINED}`,
       url: baseUrl,
+      mainEntityOfPage: { "@id": `${baseUrl}/#webpage` },
       image: `${baseUrl}/assets/Logo.png`,
       description: `Baaz is a ${BRAND_POSITIONING_COMBINED}. It delivers custom software development, enterprise product engineering, MVP development, and digital transformation-strategy through design, build, and launch-for startups and enterprises worldwide.`,
       serviceType: [
@@ -211,6 +213,7 @@ const structuredData = {
             itemOffered: {
               "@type": "Service",
               name: "Vision Intelligence Platform",
+              description: "Computer vision systems for object detection, defect inspection, OCR, and edge vision deployment.",
               url: `${baseUrl}/technologies/vision-intelligence`,
               provider: { "@id": `${baseUrl}/#organization` },
             },
@@ -221,6 +224,7 @@ const structuredData = {
             itemOffered: {
               "@type": "Service",
               name: "LLM Fine-Tuning",
+              description: "Custom fine-tuning of open-weight language models with LoRA, QLoRA, and domain evaluation harnesses.",
               url: `${baseUrl}/technologies/llm-fine-tuning`,
               provider: { "@id": `${baseUrl}/#organization` },
             },
@@ -231,6 +235,7 @@ const structuredData = {
             itemOffered: {
               "@type": "Service",
               name: "Application Modernization",
+              description: "Enterprise application modernization across web, mobile, CMS, cloud databases, and legacy architectures.",
               url: `${baseUrl}/technologies/application-modernization`,
               provider: { "@id": `${baseUrl}/#organization` },
             },
@@ -241,6 +246,7 @@ const structuredData = {
             itemOffered: {
               "@type": "Service",
               name: "Digital Process Automation",
+              description: "Workflow automation and agentic AI orchestration for faster enterprise operations and decisioning.",
               url: `${baseUrl}/technologies/digital-process-automation`,
               provider: { "@id": `${baseUrl}/#organization` },
             },
@@ -251,6 +257,7 @@ const structuredData = {
             itemOffered: {
               "@type": "Service",
               name: "Digital Supply Chain",
+              description: "Connected supply chain platforms for real-time visibility, logistics coordination, and demand planning.",
               url: `${baseUrl}/technologies/digital-supply-chain`,
               provider: { "@id": `${baseUrl}/#organization` },
             },
@@ -261,6 +268,7 @@ const structuredData = {
             itemOffered: {
               "@type": "Service",
               name: "ERPs & CRMs",
+              description: "Custom enterprise resource planning and CRM platforms tailored to industry-specific workflows.",
               url: `${baseUrl}/erp`,
               provider: { "@id": `${baseUrl}/#organization` },
             },
@@ -283,6 +291,9 @@ const structuredData = {
       publisher: { "@id": `${baseUrl}/#organization` },
       isPartOf: { "@id": `${baseUrl}/#website` },
       about: { "@id": `${baseUrl}/#organization` },
+      mainEntity: { "@id": `${baseUrl}/#organization` },
+      mainEntityOfPage: `${baseUrl}/`,
+      breadcrumb: { "@id": `${baseUrl}/#breadcrumb` },
       primaryImageOfPage: {
         "@type": "ImageObject",
         url: `${baseUrl}/assets/ogdefault.png`,
@@ -335,6 +346,8 @@ const structuredData = {
       publisher: { "@id": `${baseUrl}/#organization` },
       isPartOf: { "@id": `${baseUrl}/#website` },
       about: { "@id": `${baseUrl}/#organization` },
+      mainEntity: { "@id": `${baseUrl}/#organization` },
+      mainEntityOfPage: `${baseUrl}/get-in-touch`,
       primaryImageOfPage: {
         "@type": "ImageObject",
         url: `${baseUrl}/assets/ogdefault.png`,
@@ -346,29 +359,49 @@ const structuredData = {
       "@type": "SiteNavigationElement",
       "@id": `${baseUrl}/#site-navigation`,
       name: "Main Navigation",
+      description: "Primary navigation links across Baaz services, case studies, blog, enterprise solutions, and contact.",
       url: baseUrl,
       hasPart: [
-        { "@type": "SiteNavigationElement", name: "About", url: `${baseUrl}/about` },
-        { "@type": "SiteNavigationElement", name: "Services", url: `${baseUrl}/services` },
+        {
+          "@type": "SiteNavigationElement",
+          name: "About",
+          description: "About Baaz, engineering leadership, and global delivery model.",
+          url: `${baseUrl}/about`,
+        },
+        {
+          "@type": "SiteNavigationElement",
+          name: "Services",
+          description: "Custom software development, AI engineering, and enterprise product services.",
+          url: `${baseUrl}/services`,
+        },
         {
           "@type": "SiteNavigationElement",
           name: "Case Studies",
+          description: "Real-world engineering outcomes across FinTech, manufacturing, retail, and healthcare.",
           url: `${baseUrl}/case-studies`,
         },
-        { "@type": "SiteNavigationElement", name: "Blog", url: `${baseUrl}/blog` },
+        {
+          "@type": "SiteNavigationElement",
+          name: "Blog",
+          description: "Technical insights on software architecture, AI engineering, and product delivery.",
+          url: `${baseUrl}/blog`,
+        },
         {
           "@type": "SiteNavigationElement",
           name: "Enterprise",
+          description: "Enterprise-scale product engineering and digital transformation.",
           url: `${baseUrl}/enterprise`,
         },
         {
           "@type": "SiteNavigationElement",
           name: "ERP Solutions",
+          description: "Custom ERP and CRM software platforms built for operational workflows.",
           url: `${baseUrl}/erp`,
         },
         {
           "@type": "SiteNavigationElement",
           name: "Get in Touch",
+          description: "Contact Baaz or book a consultation with engineering leadership.",
           url: `${baseUrl}/get-in-touch`,
         },
       ],

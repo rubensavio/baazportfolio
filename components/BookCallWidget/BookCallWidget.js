@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useCallback, useEffect, useState } from "react";
+import React, { useCallback, useEffect, useRef, useState } from "react";
 import { FiChevronLeft, FiChevronRight, FiClock, FiGlobe, FiVideo } from "react-icons/fi";
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
@@ -53,6 +53,9 @@ function getInitialSelectedDay(year, month) {
 }
 
 export default function BookCallWidget() {
+  const sectionRef = useRef(null);
+  const [shouldFetchSlots, setShouldFetchSlots] = useState(false);
+
   const now = new Date();
   const [currentMonth, setCurrentMonth] = useState(
     () => new Date(now.getFullYear(), now.getMonth(), 1),
@@ -98,10 +101,32 @@ export default function BookCallWidget() {
   }, [year, month]);
 
   useEffect(() => {
+    if (shouldFetchSlots) return;
+    const el = sectionRef.current;
+    if (!el || typeof IntersectionObserver === "undefined") {
+      setShouldFetchSlots(true);
+      return;
+    }
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          setShouldFetchSlots(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: "400px 0px" },
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [shouldFetchSlots]);
+
+  useEffect(() => {
+    if (!shouldFetchSlots) return;
     fetchSlots(selectedDate, use24h);
-  }, [selectedDate, use24h, fetchSlots]);
+  }, [shouldFetchSlots, selectedDate, use24h, fetchSlots]);
 
   const previousMonth = () => {
+    setShouldFetchSlots(true);
     const next = new Date(year, month - 1, 1);
     setCurrentMonth(next);
     setSelectedDate(getInitialSelectedDay(next.getFullYear(), next.getMonth()));
@@ -109,6 +134,7 @@ export default function BookCallWidget() {
   };
 
   const nextMonth = () => {
+    setShouldFetchSlots(true);
     const next = new Date(year, month + 1, 1);
     setCurrentMonth(next);
     setSelectedDate(getInitialSelectedDay(next.getFullYear(), next.getMonth()));
@@ -117,6 +143,7 @@ export default function BookCallWidget() {
 
   const handleDateClick = (day) => {
     if (!day || !isAvailableDate(year, month, day)) return;
+    setShouldFetchSlots(true);
     setSelectedDate(day);
     setBookingResult(null);
   };
@@ -175,7 +202,7 @@ export default function BookCallWidget() {
 
   return (
     <>
-      <section className="book-call-section">
+      <section ref={sectionRef} className="book-call-section">
         <div className="book-call-wrapper">
           <div className="booking-card">
             <div className="booking-layout">

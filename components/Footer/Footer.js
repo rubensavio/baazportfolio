@@ -18,9 +18,10 @@ const Footer = () => {
                 src="/assets/Logo.webp"
                 alt="Baaz logo"
                 className="footer-logo"
-                width={120}
-                height={32}
+                width={75}
+                height={28}
                 loading="lazy"
+                decoding="async"
               />
               <span className="sr-only">Baaz Home</span>
             </Link>

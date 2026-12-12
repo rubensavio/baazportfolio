@@ -9,9 +9,14 @@ export default function HomeFaqJsonLd() {
     "@type": "FAQPage",
     "@id": `${baseUrl}/#faq`,
     url: baseUrl,
+    name: "Baaz Frequently Asked Questions",
+    description:
+      "Frequently asked questions about Baaz enterprise product engineering, industries served, engagement models, and delivery.",
     inLanguage: "en",
     isPartOf: { "@id": `${baseUrl}/#webpage` },
+    mainEntityOfPage: { "@id": `${baseUrl}/#webpage` },
     author: { "@id": `${baseUrl}/#organization` },
+    publisher: { "@id": `${baseUrl}/#organization` },
     mainEntity: HOME_FAQ_ITEMS.map(({ question, answer }) => ({
       "@type": "Question",
       name: question,

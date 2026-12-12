@@ -507,7 +507,8 @@
 
   .footer-logo {
     height: 28px;
-    width: auto;
+    width: 75px;
+    object-fit: contain;
   }
 
   .footer-tagline,
