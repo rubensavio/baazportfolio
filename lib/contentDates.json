@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12",
+  "generated": "2026-12-14",
   "routes": {
     "/": "2026-12-12",
     "/about": "2026-07-08",
@@ -19,6 +19,7 @@
     "/blog/product-engineering-process-for-enterprises": "2026-04-06",
     "/blog/reference-architecture-b2b-saas": "2026-04-06",
     "/blog/reliable-data-integration-events-cdc-outbox": "2026-04-06",
+    "/blog/scaling-ai-built-mvp-production-software": "2026-12-14",
     "/blog/signs-your-software-project-is-failing": "2026-04-06",
     "/blog/slos-error-budgets-reliability": "2026-04-06",
     "/blog/software-development-outsourcing-vs-in-house": "2026-04-06",
