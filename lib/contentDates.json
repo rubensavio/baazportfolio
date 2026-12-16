@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-16",
   "routes": {
     "/": "2026-12-12",
     "/about": "2026-07-08",
-    "/blog": "2026-12-12",
+    "/blog": "2026-12-14",
     "/blog/automated-data-labeling": "2026-07-30",
     "/blog/beam-memory-benchmark-for-ai-agents": "2026-08-07",
     "/blog/best-software-development-agencies-for-startups": "2026-04-06",

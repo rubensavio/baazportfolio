@@ -293,7 +293,6 @@ const structuredData = {
       about: { "@id": `${baseUrl}/#organization` },
       mainEntity: { "@id": `${baseUrl}/#organization` },
       mainEntityOfPage: `${baseUrl}/`,
-      breadcrumb: { "@id": `${baseUrl}/#breadcrumb` },
       primaryImageOfPage: {
         "@type": "ImageObject",
         url: `${baseUrl}/assets/ogdefault.png`,
